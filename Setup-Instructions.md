@@ -40,4 +40,21 @@
    pip install -r requirements.txt
 
 ### Configure the Project
-1. Update config.py with your LinkedIn credentials and job search preferences:
+1. Update `config.py` with your LinkedIn credentials and job search preferences:
+   ```python
+   # LinkedIn Credentials
+   USERNAME = "your_email@example.com"  # Replace with your LinkedIn email
+   PASSWORD = "your_password"  # Replace with your LinkedIn password
+
+   # Job Search Preferences
+   KEYWORDS = ["Python Developer", "Data Analyst"]  # List of job titles to search for
+   LOCATION = "United States"  # Preferred job location
+
+### Run the Script 
+1. Execute the `main.py` script:
+   ```bash
+   python3 main.py
+
+2. Check the logs:
+   ```bash
+   tail -f logs/application.log
