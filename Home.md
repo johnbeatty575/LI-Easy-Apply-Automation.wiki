@@ -1,1 +1,1 @@
-Welcome to the LI-Easy-Apply-Automation wiki!
+[[Pi Setup Instructions]]
